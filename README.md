@@ -2,6 +2,7 @@
 by Leah
 
 **I am aware Photonics exists, but I made this for versions that simply do not support Photonics**
+
 (Chocapic13' Shaders edit)
 
 ok so this is [Eclipse](https://github.com/Merlin1809/Eclipse-Shader) but the torches and lanterns and stuff are actually raytraced now. like they cast real shadows
