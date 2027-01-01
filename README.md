@@ -30,7 +30,7 @@ i made it on 26.2 with iris 1.11.2 and an rx 9070. my friend runs it on an rtx 3
 **NO PROMISES IT WORKS ON ANY OTHER VERSION**
 
 ## how to install
-1. hit the green code button and then download zip
+1. on the right go to releases, download the latest zip (not the source code)
 2. put the zip in your `shaderpacks` folder, you dont have to unzip it
 3. video settings > shader packs > pick it
 4. thats it
