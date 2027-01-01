@@ -1,11 +1,14 @@
 # Raytraced Eclipse
 by Leah
 
+**I am aware Photonics exists, but I made this for versions that simply do not support Photonics**
 (Chocapic13' Shaders edit)
 
 ok so this is [Eclipse](https://github.com/Merlin1809/Eclipse-Shader) but the torches and lanterns and stuff are actually raytraced now. like they cast real shadows
 
 and its the actual shape of the block too, so ladders, signs, fences, fence gates, trapdoors, stairs etc all get proper shadows insted of everything just being a big cube
+
+
 
 ## what it does
 - raytraced shadows from torches, lanterns, lava, basicaly anything that glows
