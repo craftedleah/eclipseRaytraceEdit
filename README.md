@@ -7,8 +7,6 @@ ok so this is [Eclipse](https://github.com/Merlin1809/Eclipse-Shader) but the to
 
 and its the actual shape of the block too, so ladders, signs, fences, fence gates, trapdoors, stairs etc all get proper shadows insted of everything just being a big cube
 
-this will remain closed source until i feel like open sourcing it (aka when its finished)
-
 ## what it does
 - raytraced shadows from torches, lanterns, lava, basicaly anything that glows
 - colored light
