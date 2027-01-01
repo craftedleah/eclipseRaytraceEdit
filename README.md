@@ -7,6 +7,8 @@ ok so this is [Eclipse](https://github.com/Merlin1809/Eclipse-Shader) but the to
 
 and its the actual shape of the block too, so ladders, signs, fences, fence gates, trapdoors, stairs etc all get proper shadows insted of everything just being a big cube
 
+this will remain closed source until i feel like open sourcing it (aka when its finished)
+
 ## what it does
 - raytraced shadows from torches, lanterns, lava, basicaly anything that glows
 - colored light
@@ -25,6 +27,7 @@ also yes the shadows are pure black, thats on purpose. its the absence of light.
 - no mac sorry, minecraft on mac doesnt have the stuff this needs
 
 i made it on 26.2 with iris 1.11.2 and an rx 9070. my friend runs it on an rtx 3060 so nvidia works too. havent tried intel
+**NO PROMISES IT WORKS ON ANY OTHER VERSION**
 
 ## how to install
 1. hit the green code button and then download zip
